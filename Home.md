@@ -52,7 +52,7 @@ used to find islands
 
 islands<br>
 <img width="1920" height="1009" alt="image" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" /><br>
-various ressources spawn on these, make an island locator to find the easily
+various ressources spawn on these, make an island locator to find them easily
 
 trading post<br>
 <img width="1920" height="1009" alt="2026-05-23_21 15 39" src="https://github.com/user-attachments/assets/816c0e90-664d-4692-8ffc-f451c2a3479a" /><br>
