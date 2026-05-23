@@ -9,7 +9,7 @@ wooden foundation<br>
 
 metal ore<br>
 <img width="368" height="169" alt="metal ore" src="https://github.com/user-attachments/assets/74e508cd-e4ce-44c1-8039-e0fd07064645" /><br>
-can be smelted
+can be smelted to make metal ingots
 
 rope<br>
 <img width="369" height="174" alt="rope" src="https://github.com/user-attachments/assets/253542ea-0eec-4f36-95c6-bc8f5528f887" />
@@ -42,7 +42,7 @@ circuit board<br>
 
 refined scrap<br>
 <img width="89" height="90" alt="image" src="https://github.com/user-attachments/assets/17e51c4e-76fa-40cd-8a2a-56609acad802" /><br>
-smelt Metal ore in a Smeltery to get it
+smelt Metal scrap in a Smeltery to get it
 
 island locator<br>
 <img width="357" height="173" alt="image" src="https://github.com/user-attachments/assets/ec1d2e86-8496-48c5-91f4-6d87c9383364" /><br>
