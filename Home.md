@@ -50,10 +50,14 @@ island locator<br>
 <img width="357" height="173" alt="image" src="https://github.com/user-attachments/assets/ec1d2e86-8496-48c5-91f4-6d87c9383364" /><br>
 used to find islands
 
+sailable raft<br>
+<img width="365" height="174" alt="image" src="https://github.com/user-attachments/assets/14f8b892-246d-4049-97eb-f92ecc84f6fb" /><br>
+use this raft to go to islands
+
 islands<br>
-<img width="1920" height="1009" alt="image" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" /><br>
+<img width="1920" height="1009" alt="island" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" /><br>
 various ressources spawn on these, make an island locator to find them easily
 
 trading post<br>
-<img width="1920" height="1009" alt="2026-05-23_21 15 39" src="https://github.com/user-attachments/assets/816c0e90-664d-4692-8ffc-f451c2a3479a" /><br>
+<img width="1920" height="1009" alt="trading post" src="https://github.com/user-attachments/assets/816c0e90-664d-4692-8ffc-f451c2a3479a" /><br>
 get blueprints and other items here
