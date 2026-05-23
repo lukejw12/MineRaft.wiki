@@ -1,5 +1,3 @@
-Welcome to the MineRaft wiki!
-
 ## this item list is non exhaustive
 
 planks<br>
