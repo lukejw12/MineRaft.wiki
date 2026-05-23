@@ -3,14 +3,14 @@ Welcome to the MineRaft wiki!
 ## this item list is non exhaustive
 
 planks<br>
-<img width="378" height="175" alt="wooden planks" src="https://github.com/user-attachments/assets/4412c8cc-7e87-4b79-b67c-a461aaed807f" />
+<img width="378" height="175" alt="wooden planks" src="https://github.com/user-attachments/assets/4412c8cc-7e87-4b79-b67c-a461aaed807f" /><br>
 can be crafted with planks or logs
 
 wooden foundation<br>
 <img width="368" height="173" alt="wooden foundation" src="https://github.com/user-attachments/assets/4181d103-6172-4202-a4a5-6886f780abcd" />
 
 metal ore<br>
-<img width="368" height="169" alt="metal ore" src="https://github.com/user-attachments/assets/74e508cd-e4ce-44c1-8039-e0fd07064645" />
+<img width="368" height="169" alt="metal ore" src="https://github.com/user-attachments/assets/74e508cd-e4ce-44c1-8039-e0fd07064645" /><br>
 can be smelted
 
 rope<br>
@@ -32,28 +32,28 @@ hammer<br>
 <img width="378" height="173" alt="hammer" src="https://github.com/user-attachments/assets/2507a7b6-11fb-4a5a-b3d8-de3c4781c6d5" />
 
 blueprint<br>
-<img width="83" height="84" alt="blueprint" src="https://github.com/user-attachments/assets/8663baa1-0530-4f29-9c0d-319d882e830a" />
+<img width="83" height="84" alt="blueprint" src="https://github.com/user-attachments/assets/8663baa1-0530-4f29-9c0d-319d882e830a" /><br>
 used to unlock various usefull blocks
 
 carpentry table<br>
-<img width="361" height="171" alt="carpentry table" src="https://github.com/user-attachments/assets/bc76e195-e97b-4663-8b87-5f0f444602bb" />
+<img width="361" height="171" alt="carpentry table" src="https://github.com/user-attachments/assets/bc76e195-e97b-4663-8b87-5f0f444602bb" /><br>
 needs to be unlocked with the blueprint first
 
 circuit board<br>
 <img width="367" height="168" alt="image" src="https://github.com/user-attachments/assets/f90359cb-4b10-42cf-9657-78d88c32552c" />
 
 refined scrap<br>
-<img width="89" height="90" alt="image" src="https://github.com/user-attachments/assets/17e51c4e-76fa-40cd-8a2a-56609acad802" />
+<img width="89" height="90" alt="image" src="https://github.com/user-attachments/assets/17e51c4e-76fa-40cd-8a2a-56609acad802" /><br>
 smelt Metal ore in a Smeltery to get it
 
 island locator<br>
-<img width="357" height="173" alt="image" src="https://github.com/user-attachments/assets/ec1d2e86-8496-48c5-91f4-6d87c9383364" />
+<img width="357" height="173" alt="image" src="https://github.com/user-attachments/assets/ec1d2e86-8496-48c5-91f4-6d87c9383364" /><br>
 used to find islands
 
 islands<br>
-<img width="1920" height="1009" alt="image" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" />
+<img width="1920" height="1009" alt="image" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" /><br>
 various ressources spawn on these, make an island locator to find the easily
 
 trading post<br>
-<img width="1920" height="1009" alt="2026-05-23_21 15 39" src="https://github.com/user-attachments/assets/816c0e90-664d-4692-8ffc-f451c2a3479a" />
+<img width="1920" height="1009" alt="2026-05-23_21 15 39" src="https://github.com/user-attachments/assets/816c0e90-664d-4692-8ffc-f451c2a3479a" /><br>
 get blueprints and other items here
