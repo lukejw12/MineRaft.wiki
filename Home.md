@@ -55,9 +55,9 @@ sailable raft<br>
 use this raft to go to islands
 
 islands<br>
-<img width="1920" height="1009" alt="island" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" /><br>
+<img width=75% height=75%" alt="island" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" /><br>
 various ressources spawn on these, make an island locator to find them easily
 
 trading post<br>
-<img width=50% height=50% alt="trading post" src="https://github.com/user-attachments/assets/816c0e90-664d-4692-8ffc-f451c2a3479a" /><br>
+<img width=75% height=75% alt="trading post" src="https://github.com/user-attachments/assets/816c0e90-664d-4692-8ffc-f451c2a3479a" /><br>
 get blueprints and other items here
