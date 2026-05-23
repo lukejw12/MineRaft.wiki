@@ -16,7 +16,7 @@ can be smelted
 rope<br>
 <img width="369" height="174" alt="rope" src="https://github.com/user-attachments/assets/253542ea-0eec-4f36-95c6-bc8f5528f887" />
 
-thatch
+thatch<br>
 <img width="380" height="175" alt="thatch" src="https://github.com/user-attachments/assets/3525811c-060a-42ef-94c8-673c99222f2c" />
 
 wheat<br>
