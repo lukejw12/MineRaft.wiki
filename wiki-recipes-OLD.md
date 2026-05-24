@@ -52,6 +52,10 @@ sailable raft<br>
 <img width="365" height="174" alt="image" src="https://github.com/user-attachments/assets/14f8b892-246d-4049-97eb-f92ecc84f6fb" /><br>
 use this raft to go to islands
 
+foundation armor<br>
+<img width="370" height="170" alt="image" src="https://github.com/user-attachments/assets/5ff4f656-8f0f-4426-97ef-f5ad25ca6cc4" /><br>
+used to protect your foundations from the shark
+
 islands<br>
 <img width=75% height=75% alt="island" src="https://github.com/user-attachments/assets/2619fa8d-8766-4e8d-aeb4-7b611470e62a" /><br>
 various ressources spawn on these, make an island locator to find them easily
