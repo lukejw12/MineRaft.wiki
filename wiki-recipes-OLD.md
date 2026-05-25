@@ -40,9 +40,6 @@ needs to be unlocked with the blueprint first
 circuit board<br>
 <img width="367" height="168" alt="image" src="https://github.com/user-attachments/assets/f90359cb-4b10-42cf-9657-78d88c32552c" /><br>
 
-batteries<br>
-<img width="374" height="172" alt="image" src="https://github.com/user-attachments/assets/544f8224-b1c3-4b3e-94f7-38122b1b0221" /><br>
-
 refined scrap<br>
 <img width="89" height="90" alt="image" src="https://github.com/user-attachments/assets/17e51c4e-76fa-40cd-8a2a-56609acad802" /><br>
 smelt Metal scrap in a Smeltery to get it
@@ -50,6 +47,9 @@ smelt Metal scrap in a Smeltery to get it
 island locator<br>
 <img width="357" height="173" alt="image" src="https://github.com/user-attachments/assets/ec1d2e86-8496-48c5-91f4-6d87c9383364" /><br>
 used to find islands
+
+batteries<br>
+<img width="374" height="172" alt="image" src="https://github.com/user-attachments/assets/544f8224-b1c3-4b3e-94f7-38122b1b0221" /><br>
 
 sailable raft<br>
 <img width="365" height="174" alt="image" src="https://github.com/user-attachments/assets/14f8b892-246d-4049-97eb-f92ecc84f6fb" /><br>
