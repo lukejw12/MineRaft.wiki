@@ -38,7 +38,13 @@ carpentry table<br>
 needs to be unlocked with the blueprint first
 
 circuit board<br>
-<img width="367" height="168" alt="image" src="https://github.com/user-attachments/assets/f90359cb-4b10-42cf-9657-78d88c32552c" />
+<img width="367" height="168" alt="image" src="https://github.com/user-attachments/assets/f90359cb-4b10-42cf-9657-78d88c32552c" /><br>
+
+batteries<br>
+<img width="374" height="172" alt="image" src="https://github.com/user-attachments/assets/544f8224-b1c3-4b3e-94f7-38122b1b0221" /<br>
+
+biofuel<br>
+<img width="367" height="171" alt="image" src="https://github.com/user-attachments/assets/4f6f393c-48b9-4dc4-8ad1-46a3e2b969ba" /><br>
 
 refined scrap<br>
 <img width="89" height="90" alt="image" src="https://github.com/user-attachments/assets/17e51c4e-76fa-40cd-8a2a-56609acad802" /><br>
