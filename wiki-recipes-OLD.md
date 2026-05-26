@@ -46,7 +46,7 @@ smelt Metal scrap in a Smeltery to get it
 
 island locator<br>
 <img width="357" height="173" alt="image" src="https://github.com/user-attachments/assets/ec1d2e86-8496-48c5-91f4-6d87c9383364" /><br>
-used to find islands
+used to find islands in a radius areound the player, to find more islands go further out
 
 batteries<br>
 <img width="374" height="172" alt="image" src="https://github.com/user-attachments/assets/544f8224-b1c3-4b3e-94f7-38122b1b0221" /><br>
