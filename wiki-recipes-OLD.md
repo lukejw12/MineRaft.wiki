@@ -44,7 +44,7 @@ refined scrap<br>
 <img width="89" height="90" alt="image" src="https://github.com/user-attachments/assets/17e51c4e-76fa-40cd-8a2a-56609acad802" /><br>
 smelt Metal scrap in a Smeltery to get it
 
-island locator<br>
+island locator - radar<br>
 <img width="357" height="173" alt="image" src="https://github.com/user-attachments/assets/ec1d2e86-8496-48c5-91f4-6d87c9383364" /><br>
 used to find islands in a radius areound the player, to find more islands go further out
 
